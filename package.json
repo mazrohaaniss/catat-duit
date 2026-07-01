@@ -1,0 +1,19 @@
+{
+  "name": "catat-duit-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "whatsapp-bot"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:bot": "npm run dev --workspace=whatsapp-bot",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:bot\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
